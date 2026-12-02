@@ -22,6 +22,21 @@ interface Props {
 const canonicalURL = new URL(Astro.url.pathname, Astro.site);
 const { title, description, image, type = "website" } = Astro.props;
 const imageURL = image ? new URL(typeof image === "string" ? image : image.src, Astro.site) : undefined;
+const personSchema = {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Favour Nwabude",
+  "url": "https://favourdevlabs.dev",
+  "jobTitle": ["Android Consultant", "Technical Writer"],
+  "knowsAbout": ["Android Development", "Security Research"],
+  "sameAs": [
+    "https://linkedin.com/in/favour-nwabude-dev",
+    "https://hashnode.com/@favour-nwabude",
+    "https://x.com/FavourDevLabs",
+    "https://mastodon.social/@favournwabude",
+    "https://github.com/favour-nwabude",
+  ],
+};
 ---
 
 <meta charset="utf-8" />
@@ -33,6 +48,9 @@ const imageURL = image ? new URL(typeof image === "string" ? image : image.src, 
 <link rel="alternate" type="application/rss+xml" title={SITE_TITLE} href={new URL("rss.xml", Astro.site)} />
 <meta name="generator" content={Astro.generator} />
 <link rel="canonical" href={canonicalURL} />
+<link rel="me" href="https://mastodon.social/@favournwabude" />
+<meta name="fediverse:creator" content="@favournwabude@mastodon.social" />
+<script type="application/ld+json" set:html={JSON.stringify(personSchema)} />
 
 <title>{title}</title>
 <meta name="description" content={description} />
