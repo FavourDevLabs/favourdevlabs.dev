@@ -4,22 +4,16 @@ import LatestTreatises from '../components/LatestTreatises.astro';
 import { SITE_DESCRIPTION, CONTACT } from '../consts';
 ---
 
-<BaseLayout title="Favour Nwabude — Android Consultant" description={SITE_DESCRIPTION} wide>
+<BaseLayout title="Favour Nwabude — Android Consultant, Technical Writer" description={SITE_DESCRIPTION} wide>
   <section id="hero">
     <div class="hero-inner">
-      <div class="hero-tag fade-up">Android Consultant</div>
+      <div class="hero-tag fade-up">Android Consultant · Technical Writer · Security Research</div>
       <h1 class="hero-name fade-up">Favour<br /><em>Nwabude</em></h1>
-      <p class="hero-sub fade-up">
-        I help businesses diagnose, improve, and harden their Android applications — with clarity,
-        precision, and no excess.
-      </p>
+      <p class="hero-sub fade-up">Driven by insatiable curiosity.</p>
+      <p class="hero-sub fade-up">I build Android software, study how it works, and write about what I learn.</p>
       <div class="hero-actions fade-up">
         <a href="#contact" class="hero-cta">Start a conversation</a>
         <a href="/treatises/" class="hero-link">Read the treatises</a>
-      </div>
-      <div class="hero-quote">
-        <blockquote>"Confine yourself to the present."</blockquote>
-        <cite>— Marcus Aurelius, Meditations</cite>
       </div>
     </div>
   </section>
@@ -35,76 +29,30 @@ import { SITE_DESCRIPTION, CONTACT } from '../consts';
         </div>
         <div class="about-body">
           <h2 class="about-heading">Efficient by principle.<br />Precise by practice.</h2>
+          <p>Two years of hands-on experience in software development, focused on Android.</p>
           <p>
-            I am an Android consultant focused on one thing: making Android applications work the way
-            they should. Not more features — better foundations. Not longer timelines — sharper
-            decisions.
+            Philosophy has shaped my life deeply, including how I approach engineering as a whole. It
+            taught me that meaning is handed to no one; we have to build it ourselves. It also taught
+            me to accept struggle and to seek out difficult work. Drawing on Nietzsche’s Übermensch, I
+            treat self-overcoming through struggle as a standard to push toward. That gives me the
+            endurance to dig into demanding code like Android’s internals.
           </p>
-          <p>
-            Over three years, I have built production Android applications entirely on-device — no
-            laptop, no IDE — studying security-focused codebases from the ground up and applying those
-            patterns to real work.
-          </p>
-          <p>
-            Stoicism taught me that most problems come from excess — excess complexity, excess
-            assumptions, excess abstraction. I apply the same discipline to code. Strip it back. Find
-            what is broken. Fix it properly.
-          </p>
-          <p>
-            Whether your app is slow, fragile, poorly architected, or simply needs an experienced eye —
-            I bring honest assessment and direct action.
-          </p>
-          <ul class="principle-list">
-            <li><span>I.</span> Diagnose before prescribing. Every codebase is different.</li>
-            <li><span>II.</span> Clarity over cleverness. Good code reads like good prose.</li>
-            <li><span>III.</span> No wasted motion. Every recommendation earns its place.</li>
-            <li><span>IV.</span> Honest assessment, always. Even when it is uncomfortable.</li>
-          </ul>
         </div>
       </div>
     </div>
   </section>
 
-  <section id="services">
+  <section id="writing">
     <div class="container">
       <div class="section-header">
-        <p class="section-label">Services</p>
-        <h2>What I do</h2>
+        <p class="section-label">Technical writing</p>
+        <h2>What I write</h2>
       </div>
-      <div class="services-grid">
-        <div class="service-card">
-          <p class="service-num">01</p>
-          <h3>Architecture Review</h3>
-          <p>
-            Your Android app's structure determines how it scales, breaks, and evolves. I audit your
-            architecture and deliver clear, actionable recommendations.
-          </p>
-        </div>
-        <div class="service-card">
-          <p class="service-num">02</p>
-          <h3>Code Quality Audit</h3>
-          <p>
-            A systematic review of your codebase — identifying technical debt, anti-patterns, and
-            critical vulnerabilities before they become expensive problems.
-          </p>
-        </div>
-        <div class="service-card">
-          <p class="service-num">03</p>
-          <h3>Performance Diagnosis</h3>
-          <p>
-            Slow apps lose users. I identify the exact causes of lag, memory leaks, and battery drain —
-            and show you precisely how to eliminate them.
-          </p>
-        </div>
-        <div class="service-card">
-          <p class="service-num">04</p>
-          <h3>Technical Advisory</h3>
-          <p>
-            Ongoing strategic guidance for your Android development decisions — from library choices to
-            team practices. A second pair of expert eyes when it matters most.
-          </p>
-        </div>
-      </div>
+      <p>
+        Technical articles on Android, Java, Kotlin and Linux. I research from official sources and
+        test what I claim before I publish it.
+      </p>
+      <p>Looking for a technical writer? <a href="#contact" class="work-link">Start a conversation</a></p>
     </div>
   </section>
 
@@ -143,15 +91,15 @@ import { SITE_DESCRIPTION, CONTACT } from '../consts';
       <div class="contact-inner">
         <div class="contact-left">
           <p class="section-label">Contact</p>
-          <h2>Let us work together.</h2>
-          <p>
-            If your Android application has problems worth solving, I am ready to look at them
-            directly. No lengthy onboarding. No vague proposals. Just honest work.
+          <h2>Get in touch</h2>
+          <p data-nosnippet>
+            Technical writing work: write to <a href={`mailto:${CONTACT.email}`}>{CONTACT.email}</a> with the
+            subject “Work”. I reply within 72 hours.
           </p>
-          <blockquote class="contact-stoic">
-            "Do not indulge in speculation about what other people are doing. Attend to what is before you."
-            <cite>— Marcus Aurelius</cite>
-          </blockquote>
+          <p data-nosnippet>
+            Questions or corrections about an article: same address, subject “Reader”. Please think your question through and state it precisely. I reply to
+            questions that are clear and well thought out.
+          </p>
         </div>
         <div class="contact-links">
           <div class="contact-item" data-nosnippet>
@@ -159,20 +107,28 @@ import { SITE_DESCRIPTION, CONTACT } from '../consts';
             <span class="contact-item-value"><a href={`mailto:${CONTACT.email}`}>{CONTACT.email}</a></span>
           </div>
           <div class="contact-item">
-            <span class="contact-item-label">GitHub</span>
-            <span class="contact-item-value"><a href={CONTACT.github} target="_blank" rel="noopener">{CONTACT.githubLabel}</a></span>
+            <span class="contact-item-label">Location</span>
+            <span class="contact-item-value">Nigeria · Available Remotely</span>
           </div>
           <div class="contact-item">
             <span class="contact-item-label">LinkedIn</span>
             <span class="contact-item-value"><a href={CONTACT.linkedin} target="_blank" rel="noopener">{CONTACT.linkedinLabel}</a></span>
           </div>
           <div class="contact-item">
-            <span class="contact-item-label">Location</span>
-            <span class="contact-item-value">Nigeria · Available Remotely</span>
+            <span class="contact-item-label">X</span>
+            <span class="contact-item-value"><a href={CONTACT.x} target="_blank" rel="noopener">{CONTACT.xLabel}</a></span>
           </div>
           <div class="contact-item">
-            <span class="contact-item-label">Response time</span>
-            <span class="contact-item-value">Within 48 hours</span>
+            <span class="contact-item-label">Mastodon</span>
+            <span class="contact-item-value"><a href={CONTACT.mastodon} target="_blank" rel="noopener">{CONTACT.mastodonLabel}</a></span>
+          </div>
+          <div class="contact-item">
+            <span class="contact-item-label">Hashnode</span>
+            <span class="contact-item-value"><a href={CONTACT.hashnode} target="_blank" rel="noopener">{CONTACT.hashnodeLabel}</a></span>
+          </div>
+          <div class="contact-item">
+            <span class="contact-item-label">GitHub</span>
+            <span class="contact-item-value"><a href={CONTACT.github} target="_blank" rel="noopener">{CONTACT.githubLabel}</a></span>
           </div>
         </div>
       </div>
