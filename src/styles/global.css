@@ -132,7 +132,7 @@ hr { border: none; border-top: 1px solid var(--border); }
 .prose p { margin-bottom: 1.5rem; }
 .prose ul, .prose ol { margin: 0 0 1.5rem 1.5rem; }
 .prose li { margin-bottom: 0.5rem; }
-.prose a { text-decoration: underline; text-underline-offset: 3px; }
+.prose a { text-decoration: underline; text-underline-offset: 3px; overflow-wrap: anywhere; }
 .prose strong { color: var(--light); }
 .prose code { font-family: var(--mono); font-size: 0.85em; padding: 0.1em 0.35em; background: var(--surface); border: 1px solid var(--border); }
 .prose pre { margin: 0 0 1.75rem; padding: 1.25rem; overflow-x: auto; border: 1px solid var(--border); line-height: 1.6; }
@@ -192,6 +192,8 @@ hr { border: none; border-top: 1px solid var(--border); }
 .feed-meta { margin-bottom: 0.5rem; }
 .feed-title { display: block; font-family: var(--serif); font-size: clamp(1.5rem, 3vw, 2rem); font-weight: 400; line-height: 1.2; color: var(--light); transition: color 0.2s; }
 .feed-desc { display: block; margin-top: 0.5rem; font-size: 0.95rem; color: var(--muted-text); }
+.feed-read { display: inline-flex; align-items: center; gap: 0.5rem; margin-top: 1rem; font-family: var(--mono); font-size: 0.7rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold); }
+.feed-read::after { content: '→'; }
 .badge { color: var(--gold); border: 1px solid var(--gold-dim); padding: 0 0.5rem; }
 .treatise-head { margin-bottom: 2.5rem; }
 .treatise-meta { margin-bottom: 1.25rem; }
@@ -205,6 +207,9 @@ hr { border: none; border-top: 1px solid var(--border); }
 .treatise-end { margin-top: 4rem; padding-top: 2.5rem; border-top: 1px solid var(--border); }
 .treatise-cta { margin-bottom: 2.5rem; }
 .treatise-cta p { margin-bottom: 1rem; color: var(--muted-text); }
+.treatise-method { margin-bottom: 2.5rem; padding-bottom: 2rem; border-bottom: 1px solid var(--border); }
+.treatise-method-label { margin-bottom: 0.65rem; font-family: var(--mono); font-size: 0.65rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold); }
+.treatise-method p:last-child { font-size: 0.95rem; line-height: 1.7; color: var(--muted-text); }
 .treatise-nav { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-bottom: 2rem; }
 .treatise-nav a { display: block; padding: 1rem 1.25rem; border: 1px solid var(--border); font-family: var(--serif); font-size: 1.15rem; line-height: 1.3; color: var(--light); }
 .treatise-nav a:hover { border-color: var(--gold-dim); opacity: 1; }
